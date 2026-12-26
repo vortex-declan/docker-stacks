@@ -1,0 +1,9 @@
+# vortex-declan/docker-stacks
+.env
+data/
+.idea/
+.env.*.local
+Thumbs.db
+build/
+*.swo
+tmp/
